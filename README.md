@@ -4,7 +4,47 @@
 
 `explore-life-directions` 是一个中文 Agent Skill。它从你经历过的一件小事聊起，每次最多问一个问题，帮你弄清自己想保留什么、哪里觉得累，以及下次能不能换一种做法。
 
-[查看技能目录](./explore-life-directions/) · [阅读核心规则](./explore-life-directions/SKILL.md) · [查看更新记录](./CHANGELOG.md)
+## 两步开始使用
+
+### 第一步 · 让你的 Agent 安装
+
+如果你的 Agent 支持安装 Skill 并能访问 GitHub，复制下面整段话，发给它即可。
+
+```text
+请帮我安装这个 GitHub 项目中的「自我探索与人生选择」Skill。
+
+https://github.com/fanjianyi37-gif/explore-life-directions
+
+请安装完整的 explore-life-directions 技能目录，
+包括 SKILL.md 和 references 文件夹。
+
+安装完成后，检查是否能够正常调用，并告诉我如何使用。
+```
+
+### 第二步 · 安装后开始对话
+
+等 Agent 确认安装成功后，发给它这句话。
+
+```text
+帮我调用「自我探索与人生选择」这个 Skill，我想深入了解一下自己。
+```
+
+如果已经有想聊的事，可以在这句话后面补充自己的经历，比如“我最近在两份工作之间犹豫，一份收入更高，另一份能让我有时间陪家人。”
+
+以后想再聊，直接调用已安装的 `explore-life-directions` 就好。
+
+<details>
+<summary>Agent 无法直接从 GitHub 安装？点这里查看手动安装步骤</summary>
+
+如果你的工具支持从本地导入 Skill，可以这样操作。
+
+1. 在仓库首页选择 **Code → Download ZIP**，解压后打开外层文件夹。
+2. 找到里面的 [`explore-life-directions`](./explore-life-directions/) 文件夹。打开它就能看到 `SKILL.md` 和 `references/`。按所用工具的 Agent Skills 安装方式导入整个文件夹，保留目录结构。
+3. 在工具中启用 `explore-life-directions`，说一件最近反复想起的小事，或直接说出你拿不定主意的地方。
+
+只需安装这一个 Skill。它不需要运行脚本。不同工具的安装位置和调用方式可能不同。
+
+</details>
 
 ## 从一件小事聊起
 
@@ -21,14 +61,6 @@
 > **我**　愿意啊。下次我可以先说好，路线和讲解我来，报名得找别人。
 
 如果你的回答是“有人管报名我也不想去了”，AI 就需要放下刚才的猜测，听听还有什么影响了你的决定。
-
-## 安装与使用
-
-1. 在仓库首页选择 **Code → Download ZIP**，解压后打开外层文件夹。
-2. 找到里面的 [`explore-life-directions`](./explore-life-directions/) 文件夹。打开它就能看到 `SKILL.md` 和 `references/`。按所用工具的 Agent Skills 安装方式导入整个文件夹，保留目录结构。
-3. 在工具中启用 `explore-life-directions`，说一件最近反复想起的小事，或直接说出你拿不定主意的地方。
-
-只需安装这一个 Skill。它不需要运行脚本。不同工具的安装位置和调用方式可能不同。
 
 ## 聊到一半，可以随时调整
 
@@ -53,6 +85,8 @@
 ```
 
 ## 想了解它为什么这样问
+
+[查看技能目录](./explore-life-directions/) · [阅读核心规则](./explore-life-directions/SKILL.md) · [查看更新记录](./CHANGELOG.md)
 
 - [提问方法与判断依据](./explore-life-directions/references/method.md) 解释什么时候继续问、什么时候停，以及怎样比较不同的选择。
 - [对话示例与常见误判](./explore-life-directions/references/examples.md) 用同一个读书账号的故事展示五种回应，并列出十二种容易误判的情况。
